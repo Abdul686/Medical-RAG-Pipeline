@@ -1,0 +1,16 @@
+# Core PDF processing
+pymupdf==1.24.10
+
+# Hybrid structured extraction
+docling>=1.20.0
+EasyOCR  
+
+# Text processing
+tqdm==4.66.5
+
+# LangChain splitters (lightweight)
+langchain-text-splitters==0.2.2
+
+# Required by docling / text handling
+regex==2024.5.15
+unicodedata2==15.1.0

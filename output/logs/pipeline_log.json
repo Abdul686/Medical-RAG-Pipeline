@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Comprehensive diagnostic model for osteosarcoma",
+    "source_type": "research",
+    "pages": 8,
+    "text_pages": 8,
+    "chunks": 58,
+    "images": 20,
+    "method": "docling",
+    "status": "success"
+  },
+  {
+    "file": "NCCN guidelines for Bone Cancer patients",
+    "source_type": "guideline",
+    "pages": 74,
+    "text_pages": 71,
+    "chunks": 202,
+    "images": 25,
+    "method": "pymupdf",
+    "status": "success"
+  },
+  {
+    "file": "Osteosarcoma Types",
+    "source_type": "research",
+    "pages": 2,
+    "text_pages": 0,
+    "chunks": 0,
+    "images": 2,
+    "method": "pymupdf",
+    "status": "success"
+  },
+  {
+    "file": "Osteosarcoma",
+    "source_type": "research",
+    "pages": 51,
+    "text_pages": 51,
+    "chunks": 115,
+    "images": 3,
+    "method": "pymupdf",
+    "status": "success"
+  }
+]
