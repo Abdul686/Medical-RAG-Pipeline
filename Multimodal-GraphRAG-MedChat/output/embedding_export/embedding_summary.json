@@ -1,0 +1,54 @@
+{
+  "model": "BAAI/bge-base-en-v1.5",
+  "embedding_dim": 768,
+  "collection": "medical_reviews",
+  "text_embeddings": {
+    "count": 460,
+    "dim": 768,
+    "norm_mean": 1.0,
+    "norm_min": 1.0,
+    "norm_max": 1.0,
+    "norm_stddev": 0.0,
+    "all_normalized": true,
+    "by_cancer_type": {
+      "leukemia": 82,
+      "breast": 46,
+      "lung": 60,
+      "melanoma": 131,
+      "osteosarcoma": 49,
+      "skin": 92
+    },
+    "by_content_type": {
+      "prognosis_data": 102,
+      "clinical_recommendation": 83,
+      "clinical_text": 215,
+      "table_caption": 12,
+      "statistical_methods": 2,
+      "figure_caption": 46
+    }
+  },
+  "caption_embeddings": {
+    "count": 28,
+    "dim": 768,
+    "norm_mean": 1.0,
+    "norm_min": 1.0,
+    "norm_max": 1.0,
+    "norm_stddev": 0.0,
+    "all_normalized": true,
+    "by_cancer_type": {
+      "breast": 1,
+      "lung": 5,
+      "melanoma": 13,
+      "skin": 9
+    },
+    "by_content_type": {
+      "figure_caption": 22,
+      "table_caption": 6
+    }
+  },
+  "output_files": {
+    "text_embeddings": "D:\\Desktop\\Medica RAG pipeline\\Multimodal-GraphRAG-MedChat\\output\\embedding_export\\text_embeddings.jsonl",
+    "caption_embeddings": "D:\\Desktop\\Medica RAG pipeline\\Multimodal-GraphRAG-MedChat\\output\\embedding_export\\caption_embeddings.jsonl",
+    "image_metadata": "D:\\Desktop\\Medica RAG pipeline\\Multimodal-GraphRAG-MedChat\\output\\images\\image_metadata.json"
+  }
+}
